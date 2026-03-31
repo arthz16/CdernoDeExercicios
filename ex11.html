@@ -1,0 +1,18 @@
+<head>
+
+</head>
+<body>
+    <script>
+        var HT = parseInt(prompt("Quantas horas você trabalhou no mês?"))
+        var VH = parseInt(prompt("valor hora trabalhada: "))
+        var PD = parseInt(prompt("Valor de percentual de desconto:"))
+        var SB = HT * VH
+        var TD = (PD/100)*SB
+        var SL = SB - TD
+        document.write("Quantas horas você trabalhou " + VH + "<br>")
+        document.write("Seu salario bruto é: " + SB + "<br>")
+        document.write("Descontos: " + TD + "<br>") 
+        document.write("salario liquido: " + SL + "<br>")
+
+    </script>
+</body>
